@@ -38,7 +38,7 @@ All steps use the fixed build `ana.585` and the CDB global tag `calo004`. This t
 The package is part of the sPHENIX tutorials repository, https://github.com/sPHENIX-Collaboration/tutorials, in the directory `TrackJetAnalysis`. It is run on an SDCC interactive node, where the input DSTs are readable.
 
 ```bash
-git clone https://github.com/sPHENIX-Collaboration/tutorials.git    # anywhere you can write
+git clone git@github.com:sPHENIX-Collaboration/tutorials.git    # anywhere you can write
 cd tutorials/TrackJetAnalysis
 ./build.sh                      # -> install/lib/libTrackJetAnalysis.so
 ./run_TrackJetAnalysis.sh 1000  # 1000 events (about 1 min); no argument or 0 = all events

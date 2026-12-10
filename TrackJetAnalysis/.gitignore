@@ -1,0 +1,10 @@
+# build products and job outputs (everything else in this directory is source)
+build/
+install/
+*.root
+!pythia/pythia8_trackJet.root
+*.log
+*.pdf
+*.png
+pythia/pythia8TrackJet
+pythia/jobs/

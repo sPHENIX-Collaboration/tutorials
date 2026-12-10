@@ -97,7 +97,7 @@ The analysis then uses the calibrated jet from `JetCalib`, which carries the sam
 
 All observables are filled in bins of calibrated jet pT (default edges 10, 15, 20, 30 and 50 GeV), and `h_nJet` holds the number of jets used for normalization.
 
-- **Fragmentation function:** `h_z`, with $z = \vec{p}_{\mathrm{trk}} \cdot \vec{p}_{\mathrm{jet}} / \lvert \vec{p}_{\mathrm{jet}} \rvert^2$, and `h_xi`, with $\xi = \ln(1/z)$.
+- **Fragmentation function:** `h_z`, with z = p_trk · p_jet / |p_jet|², where p_trk and p_jet are the track and jet momentum vectors, and `h_xi`, with ξ = ln(1/z).
 - **Jet shape:** `h_rho`, filled at the track's distance r from the axis with weight pT,trk / pT,jet. After division by N_jet and δr, this gives ρ(r).
 - **Track pT in jets:** `h_trkPtJet`. The per-jet track multiplicity is in `h_nTrkInJet`, and the charged fraction Σ pT,trk / pT,jet is in `h_chFrac`.
 - **Underlying event:** every observable also has a `_perp` copy, filled for the two cones at φ_jet ± π/2 at the jet's η with a weight of 1/2, so that it represents one cone per jet. `plotTrackJet.C` subtracts this copy from the jet-cone distribution.
